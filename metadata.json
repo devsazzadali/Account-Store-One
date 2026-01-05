@@ -1,0 +1,9 @@
+
+{
+  "name": "Account Store One - Premium Digital Store",
+  "description": "A high-end, marketplace-styled digital goods store with complete admin control, user dashboards, and real-time order tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
